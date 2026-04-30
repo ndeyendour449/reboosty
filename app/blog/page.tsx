@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <>
-      <Header variant="solid" />
+      <Header  />
       <main>
         <PageHero
           title="Notre Blog"
